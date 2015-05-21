@@ -14,7 +14,7 @@ For enterprise (if you need WebDav level2 for Mac finder or Windows Explorer sup
 
 Go to http://milton.io/about/license/index.html and get a trial enterprise license, or purchase a license. Put the two files--milton.license.properties and milton.license.sig--into a location on the build machine
 
-Copy the profile information for the Maven settings.xml file as shown in the example settings file which can be found here.  It will look like this
+Copy the profile information for the Maven settings.xml file as shown in the example settings file which can be found [here](https://github.com/DICE-UNC/irods-webdav/blob/master/sample-maven-settings.xml).  It will look like this
 
 
 ```XML
