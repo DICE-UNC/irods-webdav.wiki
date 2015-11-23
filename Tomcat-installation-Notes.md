@@ -34,3 +34,22 @@ Add the following to /etc/tomcat/server.xml, right inside the <host></host> stan
 
 
 ```
+
+## Install authbind
+
+
+Then configure authbind in the /etc/default/tomcat7 file
+
+
+```
+
+
+# If you run Tomcat on port numbers that are all higher than 1023, then you
+# do not need authbind.  It is used for binding Tomcat to lower port numbers.
+# NOTE: authbind works only with IPv4.  Do not enable it when using IPv6.
+# (yes/no, default: no)
+AUTHBIND=yes
+
+
+
+```
