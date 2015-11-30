@@ -1,8 +1,8 @@
 # Dev links
 
 * Milton.io docs - [here](http://milton.io/guide/index.html)
-* mounting webdav on linux with davfs [here ](http://techiech.blogspot.com/2013/04/mounting-webdav-directory-in-linux.html) - maybe that doesn't work...
-* using cadaver - on ubuntu works better? [here] (https://www.digitalocean.com/community/tutorials/how-to-configure-webdav-access-with-apache-on-ubuntu-12-04)
+* mounting webdav on linux with davfs [here ](http://techiech.blogspot.com/2013/04/mounting-webdav-directory-in-linux.html) 
+* using cadaver - [here] (https://www.digitalocean.com/community/tutorials/how-to-configure-webdav-access-with-apache-on-ubuntu-12-04)
 
 # Building 
 
